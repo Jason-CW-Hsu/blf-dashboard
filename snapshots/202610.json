@@ -1,11 +1,11 @@
 {
   "period": "202610",
-  "generatedAt": "2026-12-07T14:42:24.899Z",
+  "generatedAt": "2026-12-08T04:49:01.128Z",
   "fx": {
-    "usdTwd": 33.035,
+    "usdTwd": 33.05,
     "sourceUrl": "https://rate.bot.com.tw/xrt?Lang=en-US",
-    "quotedAt": "2026-12-07T22:34:00+08:00",
-    "fetchedAt": "2026-12-07T14:42:24.258Z",
+    "quotedAt": "2026-12-08T12:42:00+08:00",
+    "fetchedAt": "2026-12-08T04:48:59.713Z",
     "fallback": false
   },
   "assets": [
