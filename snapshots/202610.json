@@ -1,11 +1,11 @@
 {
   "period": "202610",
-  "generatedAt": "2026-12-31T19:39:00.565Z",
+  "generatedAt": "2027-01-01T01:12:26.333Z",
   "fx": {
     "usdTwd": 33.175,
     "sourceUrl": "https://rate.bot.com.tw/xrt?Lang=en-US",
     "quotedAt": "2026-12-31T19:46:00+08:00",
-    "fetchedAt": "2026-12-31T19:39:00.234Z",
+    "fetchedAt": "2027-01-01T01:12:26.101Z",
     "fallback": true,
     "fallbackReason": "即時匯率讀取失敗：HTTP 403"
   },
